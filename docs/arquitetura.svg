@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="Fluxo da plataforma Giro Seda: Produtores, Marketplace, Indústrias e Economia Circular">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e" />
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d4a843" />
+    </marker>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="0" y="0" width="960" height="320" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Title -->
+  <text x="480" y="38" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Fluxo da Plataforma — Giro Seda</text>
+  <text x="480" y="58" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Economia circular conectando produtores e compradores de subprodutos da sericicultura</text>
+
+  <!-- Box 1: Produtores -->
+  <rect x="36" y="102" width="185" height="118" rx="10" fill="#0d1117" stroke="#4c566a" stroke-width="1.5" />
+  <text x="128" y="132" text-anchor="middle" fill="#d4a843" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">OFERTA</text>
+  <text x="128" y="156" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Produtores</text>
+  <text x="128" y="178" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Cadastro de lotes,</text>
+  <text x="128" y="195" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">volume e disponibilidade</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="223" y1="161" x2="263" y2="161" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 2: Giro Seda Core -->
+  <rect x="271" y="84" width="418" height="154" rx="12" fill="#0d1117" stroke="#81a1c1" stroke-width="1.8" />
+  <text x="480" y="111" text-anchor="middle" fill="#81a1c1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">PLATAFORMA GIRO SEDA (MARKETPLACE)</text>
+
+  <!-- Sub-box A -->
+  <rect x="291" y="128" width="118" height="90" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+  <text x="350" y="158" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Catálogo</text>
+  <text x="350" y="178" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Categorização e</text>
+  <text x="350" y="193" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">padronização</text>
+
+  <!-- Arrow A -> B -->
+  <line x1="411" y1="173" x2="419" y2="173" stroke="#8b949e" stroke-width="1.5" />
+
+  <!-- Sub-box B -->
+  <rect x="421" y="128" width="118" height="90" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+  <text x="480" y="158" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Conexão</text>
+  <text x="480" y="178" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Busca, filtros</text>
+  <text x="480" y="193" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">e negociação</text>
+
+  <!-- Arrow B -> C -->
+  <line x1="541" y1="173" x2="549" y2="173" stroke="#8b949e" stroke-width="1.5" />
+
+  <!-- Sub-box C -->
+  <rect x="551" y="128" width="118" height="90" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+  <text x="610" y="158" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Rastreabilidade</text>
+  <text x="610" y="178" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Histórico de status</text>
+  <text x="610" y="193" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">e transações</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="691" y1="161" x2="731" y2="161" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 3: Indústrias -->
+  <rect x="739" y="102" width="185" height="118" rx="10" fill="#0d1117" stroke="#4c566a" stroke-width="1.5" />
+  <text x="831" y="132" text-anchor="middle" fill="#d4a843" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">DEMANDA</text>
+  <text x="831" y="156" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Indústrias</text>
+  <text x="831" y="178" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Aquisição e</text>
+  <text x="831" y="195" text-anchor="middle" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">reaproveitamento</text>
+
+  <!-- Circular Economy Return Loop -->
+  <path d="M 831 220 L 831 268 Q 831 278 821 278 L 138 278 Q 128 278 128 268 L 128 228" fill="none" stroke="#d4a843" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrowGold)" />
+  <rect x="355" y="264" width="250" height="26" rx="13" fill="#161b22" stroke="#d4a843" stroke-width="1.2" />
+  <text x="480" y="281" text-anchor="middle" fill="#d4a843" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Ciclo de Economia Circular &amp; Nova Receita</text>
+</svg>
