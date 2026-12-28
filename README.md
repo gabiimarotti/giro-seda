@@ -2,7 +2,7 @@
 
 # Giro Seda
 
-**Marketplace de economia circular para resíduos e subprodutos da sericicultura**
+**Marketplace B2B de economia circular para resíduos e subprodutos da sericicultura**
 
 <p>
   <img src="https://img.shields.io/badge/2%C2%BA_Lugar-Hackathon_InovaAgro-d4a843?style=for-the-badge" alt="2º Lugar no Hackathon InovaAgro" />
@@ -17,97 +17,88 @@
 
 ## Contexto
 
-O **Giro Seda** foi concebido durante o **Hackathon InovaAgro** (realizado na **Expoingá / Sociedade Rural de Maringá**, em **maio de 2026**), conquistando o **2º lugar**.
+O **Giro Seda** nasceu durante **48 horas de imersão** nos dias **11, 12 e 13 de maio de 2026** no **Hackathon InovaAgro** (**Expoingá 2026 / Sociedade Rural de Maringá**), conquistando o **2º lugar**.
 
-Este repositório reúne a visão de produto, arquitetura de solução e documentação técnica do case — funcionando como portfólio de concepção, modelagem de dados e regras de negócio.
+Este repositório reúne a documentação completa do projeto: fundamentação técnica e de mercado, requisitos e descoberta de produto, arquitetura de software e fluxo de dados, protótipos visuais (produtor e comprador), roteiro de pitch e mockup interativo.
 
 ---
 
 ## O Problema
 
-Na cadeia produtiva da **sericicultura**, diversos resíduos e subprodutos com potencial de reaproveitamento acabam **subaproveitados ou descartados** por falta de:
+O Paraná concentra **86% da produção nacional de seda**, com **mais de 2.100 produtores rurais** em agricultura familiar integrada e grandes fiações centralizadoras. Embora a cadeia produza em ambiente **100% livre de agrotóxicos**, grande parte de seus subprodutos biológicos acaba descartada ou subutilizada por dois gargalos críticos:
 
-- **Visibilidade de oferta e demanda** entre produtores rurais e indústrias/compradores;
-- **Padronização de informações** sobre tipo, volume, disponibilidade e origem dos subprodutos;
-- **Um canal centralizado e confiável** para negociação e acompanhamento das transações.
+- **Urgência biológica de degradação:** subprodutos como a **crisálida úmida** sofrem decomposição e fermentação poucas horas após o cozimento dos casulos, gerando odores, vetores e passivo sanitário.
+- **Paralisia burocrática e risco ambiental:** a legislação exige rastreabilidade e Plano de Gerenciamento de Resíduos Sólidos (**PGRS**). A complexidade documental e o receio de multas afastam produtores e fiações da venda formal.
 
 ---
 
 ## A Solução
 
-O **Giro Seda** propõe um **marketplace B2B focado em economia circular**, conectando produtores da sericicultura a empresas e indústrias interessadas em reaproveitar esses insumos.
+O **Giro Seda** é um **marketplace B2B 100% digital e *asset-light*** que conecta geradores (produtores familiares e fiações) a indústrias compradoras, unindo **comercialização de biomassa** e **pré-preenchimento automatizado do PGRS** no mesmo fluxo:
 
-Ao estruturar o fluxo ponta a ponta — da oferta à rastreabilidade da transação —, a plataforma:
-
-- Reduz o desperdício na cadeia da seda;
-- Gera uma nova fonte de receita e valorização para o produtor;
-- Facilita o acesso de indústrias a matéria-prima reaproveitável com histórico de origem.
-
----
-
-## Principais Funcionalidades
-
-| Módulo | Descrição |
+| Subproduto | Destino Agroindustrial |
 | :--- | :--- |
-| **Cadastro e Oferta de Subprodutos** | Registro estruturado pelo produtor com categoria, volume estimado, condições, janela de disponibilidade e região. |
-| **Busca e Conexão** | Filtros por tipo de subproduto, quantidade e localização para aproximar produtores e compradores/indústrias. |
-| **Rastreabilidade e Transações** | Registro das etapas da negociação e histórico de origem/destino, garantindo transparência do início ao fim. |
+| **Crisálida (Pupa)** *(até 70% de proteína)* | Nutrição animal (*Pet Food* premium e piscicultura) |
+| **Cama do Bicho-da-Seda** *(rico em N e K)* | Biofertilizantes orgânicos e compostagem avançada |
+| **Galhadas de Amoreira** *(biomassa lignocelulósica)* | Estruturante de solo ou geração de energia limpa |
+
+### Diferenciais & Modelo Operacional
+- **Modelo logístico FOB (*Free On Board*):** retirada, frete e carregamento sob responsabilidade da indústria compradora (zero frota ou estoque próprio).
+- **Compliance preventivo (KYB):** validação de CNPJ, CNAE e Licença Ambiental antes da compra.
+- **Rastreabilidade e antifraude:** foto obrigatória pela câmera nativa com **GPS e *timestamp***, bloqueando uploads da galeria.
+- **Segurança financeira (*escrow*):** pagamento retido em custódia e liberado após confirmação bilateral da retirada.
+- **Validação legal:** PGRS pré-preenchido automaticamente e auditado por engenheiro ambiental homologado com emissão de **ART**.
+- **Monetização:** **Take Rate** transacional sobre cada lote negociado (sem mensalidade).
+
+### Contexto de Mercado (Bioinsumos — Base 2025)
+- **R$ 6,2 bilhões** em vendas consolidadas no Brasil
+- **+28%** de crescimento real anual
+- **194 milhões de hectares** tratados com soluções biológicas
+- *Fonte: Croplife Brasil / Canal Rural (detalhado na [Documentação Oficial v5.0](./docs/fundamentacao-tecnica-e-mercado.pdf)).*
 
 ---
 
-## Arquitetura & Fluxo da Plataforma
+## Arquitetura de Software e Fluxo de Dados
 
 <p align="center">
-  <img src="./docs/arquitetura.svg" alt="Diagrama de arquitetura e fluxo da plataforma Giro Seda" width="100%" />
+  <img src="./docs/arquitetura.jpg" alt="Diagrama de arquitetura de software e fluxo de dados do Giro Seda" width="100%" />
 </p>
 
-> A especificação detalhada de dores, personas, requisitos funcionais/não funcionais e regras de negócio está disponível em [`docs/requisitos.md`](./docs/requisitos.md).
+> Fluxo completo cobrindo **App Mobile do Gerador**, **Portal do Comprador B2B**, **Painel do Engenheiro Ambiental**, **KYB & Antifraude**, **Motor de Lotes**, **Motor de PGRS**, **Escrow**, **SLA FOB** e integrações externas.
 
 ---
 
-## Telas, Protótipo & Materiais
+## Protótipos
 
-Os artefatos visuais e a apresentação do hackathon podem ser adicionados diretamente nas pastas `assets/` e `docs/` e exibidos aqui:
-
-- **Pitch Deck:** [`docs/pitch-deck.pdf`](./docs/pitch-deck.pdf) *(aguardando upload)*
-- **Protótipo (Home):** `assets/prototipo-home.png` *(aguardando upload)*
-- **Premiação InovaAgro:** `assets/premiacao-inovaagro.jpg` *(aguardando upload)*
-
-<!--
-Assim que subir as imagens e o PDF, descomente o bloco abaixo e remova a lista acima:
-
+### Visão do Comprador (Bolsa de Subprodutos)
 <p align="center">
-  <img src="./assets/prototipo-home.png" alt="Protótipo da tela inicial do Giro Seda" width="48%" />
-  <img src="./assets/premiacao-inovaagro.jpg" alt="Equipe Giro Seda na premiação do 2º lugar no Hackathon InovaAgro" width="48%" />
+  <img src="./assets/prototipo-comprador.jpg" alt="Protótipo da visão do comprador: Marketplace, Detalhes do Lote e Compra Concluída com PGRS" width="100%" />
+</p>
+<p align="center">
+  <sub>Vitrine de lotes disponíveis → Detalhes com foto verificada, peso, frete FOB e PGRS incluso → Compra concluída com custódia (escrow) e documento emitido.</sub>
 </p>
 
-- **Pitch Deck completo:** [Abrir apresentação (PDF)](./docs/pitch-deck.pdf)
--->
+### Visão do Produtor (Painel do Gerador)
+<p align="center">
+  <img src="./assets/prototipo-produtor.jpg" alt="Protótipo da visão do produtor: Painel, Cadastrar Lote e Confirmação de Retirada Física" width="100%" />
+</p>
+<p align="center">
+  <sub>Receita acumulada no mês → Cadastro enxuto com foto tirada no local (GPS) → Acompanhamento da coleta FOB e confirmação bilateral de retirada.</sub>
+</p>
+
+> O mockup interativo de demonstração em React (com simulação de vitrine, detalhes e geração de PGRS) está disponível em [`prototype/GiroSedaMockup.jsx`](./prototype/GiroSedaMockup.jsx).
 
 ---
 
-## Minha Atuação
+## Documentação Completa
 
-Atuação focada na construção do case de produto e solução durante o hackathon:
-
-- Concepção do produto e definição da proposta de valor;
-- Modelagem da solução, fluxo principal e regras de negócio;
-- Estruturação da documentação técnica e apoio na apresentação (*pitch*).
-
-> *Ajuste os tópicos acima conforme os detalhes específicos da sua contribuição.*
-
----
-
-## Equipe e Créditos
-
-Projeto desenvolvido em equipe no **Hackathon InovaAgro — Expoingá / Sociedade Rural de Maringá (maio/2026)**, premiado com o **2º lugar**:
-
-- **Gabriela Marotti** ([@gabiimarotti](https://github.com/gabiimarotti))
-- **Amanda Rodrigues Neves**
-- **Maria Eduarda**
-- **Lorena**
-- **Julia Oliveira**
-- **Julia Yumi**
+| Documento | Descrição |
+| :--- | :--- |
+| [**Fundamentação Técnica e Mercado (PDF)**](./docs/fundamentacao-tecnica-e-mercado.pdf) | Documentação Oficial v5.0: diagnóstico do problema, portfólio de subprodutos, indicadores de mercado (Base 2025), go-to-market, compliance, antifraude e relato do Hackathon. |
+| [**Requisitos e Descoberta de Produto**](./docs/requisitos.md) | Contexto, personas, escopo do MVP, roadmap, **12 Requisitos Funcionais (RF)**, **6 Requisitos Não Funcionais (RNF)**, **9 Regras de Negócio (RN)** e fluxo principal em 7 etapas. |
+| [**Arquitetura e Fluxo de Dados**](./docs/arquitetura.jpg) | Diagrama completo das camadas de cliente, segurança/KYB, microsserviços, integrações externas e armazenamento. |
+| [**Roteiro do Pitch**](./docs/pitch.md) | Roteiro completo de apresentação (5 minutos / 12 slides) utilizado na narrativa do hackathon. |
+| [**Mockup Interativo (React)**](./prototype/GiroSedaMockup.jsx) | Componente React demonstrativo (`home`, `details` e `success`) com simulação de compra e emissão de PGRS. |
 
 ---
 
@@ -116,20 +107,27 @@ Projeto desenvolvido em equipe no **Hackathon InovaAgro — Expoingá / Sociedad
 ```text
 giro-seda/
 ├── README.md
+├── assets/
+│   ├── prototipo-comprador.jpg                 # Telas da visão do comprador
+│   └── prototipo-produtor.jpg                  # Telas da visão do produtor
 ├── docs/
-│   ├── README.md               # Guia de anexos da documentação
-│   ├── arquitetura.svg         # Diagrama de fluxo da plataforma
-│   ├── requisitos.md           # Dores, personas, requisitos e regras de negócio
-│   └── pitch-deck.pdf          # (Adicionar) Apresentação usada no Hackathon
-└── assets/
-    ├── prototipo-home.png      # (Adicionar) Prints do protótipo (Figma/telas)
-    └── premiacao-inovaagro.jpg # (Adicionar) Foto da equipe / 2º lugar
+│   ├── arquitetura.jpg                         # Diagrama de arquitetura e fluxo de dados
+│   ├── fundamentacao-tecnica-e-mercado.pdf     # Documentação Oficial v5.0 (PDF)
+│   ├── pitch.md                                # Roteiro completo do pitch (12 slides)
+│   └── requisitos.md                           # Requisitos (RF, RNF, RN), personas e fluxos
+└── prototype/
+    └── GiroSedaMockup.jsx                      # Mockup interativo em React
 ```
 
 ---
 
-## Próximos Passos (Roadmap Sugerido)
+## Equipe e Créditos
 
-- [ ] Adicionar `docs/pitch-deck.pdf`, `assets/prototipo-home.png` e `assets/premiacao-inovaagro.jpg`.
-- [ ] Modelar o esquema relacional do banco de dados (produtores, compradores, lotes/subprodutos e transações).
-- [ ] Desenvolver protótipo funcional da API backend para cadastro, busca e rastreabilidade de lotes.
+Projeto desenvolvido em equipe no **Hackathon InovaAgro — Expoingá 2026 (Sociedade Rural de Maringá)**, premiado com o **2º lugar**:
+
+- **Amanda Rodrigues Neves**
+- **Gabriela Marotti dos Santos** ([@gabiimarotti](https://github.com/gabiimarotti))
+- **Julia Oliveira dos Santos**
+- **Julia Yumi Hashimoto**
+- **Lorena de Oliveira Dias**
+- **Maria Eduarda de Oliveira Carvalho**
